@@ -1,0 +1,16 @@
+{
+  "folders": [
+	{
+		"path": "../../../Документы/Projects"
+	},
+	{
+		"path": "../../../Документы/Projects/calculator"
+	},
+	{
+		"path": "../../../Документы/Projects/egor"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "calculator"
+  }
+}
